@@ -69,6 +69,29 @@
    "emergency": false,
    "closed": true,
    "deleted": false
+  },
+  "d491939edec7": {
+   "id": "d491939edec7",
+   "flightNumber": "CMA626",
+   "dep": "LFPG",
+   "arr": "ZSPD",
+   "pilotKey": "72358539ce86",
+   "pilot": "Athan C.",
+   "aircraft": "B77L",
+   "date": "2026-12-06T16:41:19.793Z",
+   "blockMin": 719,
+   "rating": 9.9,
+   "cargoKg": 660,
+   "network": {
+    "name": "vatsim",
+    "pings": 309,
+    "pingsTotal": 737,
+    "ratio": 0.41926729986431477,
+    "lastPing": "2026-12-06T16:40:34.552Z"
+   },
+   "emergency": false,
+   "closed": true,
+   "deleted": false
   }
  }
 }

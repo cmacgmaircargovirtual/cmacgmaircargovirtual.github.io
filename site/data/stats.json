@@ -1,18 +1,28 @@
 {
-  "generatedAt": "2026-11-15T23:25:52.101Z",
+  "generatedAt": "2026-12-06T19:14:34.721Z",
   "status": "ok",
   "totals": {
-    "flights": 3,
-    "blockMinutes": 1620,
+    "flights": 4,
+    "blockMinutes": 2339,
     "pilots": 1,
-    "cargoKg": 1040,
-    "avgRating": 9.6
+    "cargoKg": 1700,
+    "avgRating": 9.7
   },
   "last30": {
-    "flights": 3,
-    "blockMinutes": 1620
+    "flights": 4,
+    "blockMinutes": 2339
   },
   "recent": [
+    {
+      "flightNumber": "CMA626",
+      "dep": "LFPG",
+      "arr": "ZSPD",
+      "pilot": "Athan C.",
+      "aircraft": "B77L",
+      "blockMin": 719,
+      "rating": 9.9,
+      "date": "2026-12-06T16:41:19.793Z"
+    },
     {
       "flightNumber": "CMA572",
       "dep": "LTAC",
@@ -47,11 +57,16 @@
   "topPilots": [
     {
       "name": "Athan C.",
-      "flights": 3,
-      "blockMinutes": 1620
+      "flights": 4,
+      "blockMinutes": 2339
     }
   ],
   "topRoutes": [
+    {
+      "dep": "LFPG",
+      "arr": "ZSPD",
+      "flights": 1
+    },
     {
       "dep": "LTAC",
       "arr": "LFPG",

@@ -1,18 +1,28 @@
 {
-  "generatedAt": "2026-12-06T19:14:34.721Z",
+  "generatedAt": "2026-12-09T12:40:36.058Z",
   "status": "ok",
   "totals": {
-    "flights": 4,
-    "blockMinutes": 2339,
+    "flights": 5,
+    "blockMinutes": 2961,
     "pilots": 1,
-    "cargoKg": 1700,
+    "cargoKg": 2504,
     "avgRating": 9.7
   },
   "last30": {
-    "flights": 4,
-    "blockMinutes": 2339
+    "flights": 5,
+    "blockMinutes": 2961
   },
   "recent": [
+    {
+      "flightNumber": "CMA8915",
+      "dep": "ZSPD",
+      "arr": "PANC",
+      "pilot": "Athan C.",
+      "aircraft": "B77L",
+      "blockMin": 622,
+      "rating": 10,
+      "date": "2026-12-09T11:54:20.701Z"
+    },
     {
       "flightNumber": "CMA626",
       "dep": "LFPG",
@@ -57,11 +67,16 @@
   "topPilots": [
     {
       "name": "Athan C.",
-      "flights": 4,
-      "blockMinutes": 2339
+      "flights": 5,
+      "blockMinutes": 2961
     }
   ],
   "topRoutes": [
+    {
+      "dep": "ZSPD",
+      "arr": "PANC",
+      "flights": 1
+    },
     {
       "dep": "LFPG",
       "arr": "ZSPD",

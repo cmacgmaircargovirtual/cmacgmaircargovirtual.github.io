@@ -92,6 +92,29 @@
    "emergency": false,
    "closed": true,
    "deleted": false
+  },
+  "c19714727fa3": {
+   "id": "c19714727fa3",
+   "flightNumber": "CMA8915",
+   "dep": "ZSPD",
+   "arr": "PANC",
+   "pilotKey": "72358539ce86",
+   "pilot": "Athan C.",
+   "aircraft": "B77L",
+   "date": "2026-12-09T11:54:20.701Z",
+   "blockMin": 622,
+   "rating": 10,
+   "cargoKg": 804,
+   "network": {
+    "name": "vatsim",
+    "pings": 637,
+    "pingsTotal": 637,
+    "ratio": 1,
+    "lastPing": "2026-12-09T11:53:37.924Z"
+   },
+   "emergency": false,
+   "closed": true,
+   "deleted": false
   }
  }
 }

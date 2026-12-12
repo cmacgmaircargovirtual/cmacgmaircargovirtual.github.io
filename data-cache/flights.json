@@ -115,6 +115,29 @@
    "emergency": false,
    "closed": true,
    "deleted": false
+  },
+  "52dace655ab5": {
+   "id": "52dace655ab5",
+   "flightNumber": "CMA8528",
+   "dep": "PANC",
+   "arr": "KORD",
+   "pilotKey": "72358539ce86",
+   "pilot": "Athan C.",
+   "aircraft": "B77L",
+   "date": "2026-12-12T20:03:39.705Z",
+   "blockMin": 336,
+   "rating": 10,
+   "cargoKg": 557,
+   "network": {
+    "name": "vatsim",
+    "pings": 382,
+    "pingsTotal": 382,
+    "ratio": 1,
+    "lastPing": "2026-12-12T20:02:43.212Z"
+   },
+   "emergency": false,
+   "closed": true,
+   "deleted": false
   }
  }
 }

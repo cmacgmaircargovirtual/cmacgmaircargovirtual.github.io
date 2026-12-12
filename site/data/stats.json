@@ -1,18 +1,28 @@
 {
-  "generatedAt": "2026-12-12T04:08:03.472Z",
+  "generatedAt": "2026-12-12T20:39:59.127Z",
   "status": "ok",
   "totals": {
-    "flights": 5,
-    "blockMinutes": 2961,
+    "flights": 6,
+    "blockMinutes": 3297,
     "pilots": 1,
-    "cargoKg": 2504,
-    "avgRating": 9.7
+    "cargoKg": 3061,
+    "avgRating": 9.8
   },
   "last30": {
-    "flights": 4,
-    "blockMinutes": 2246
+    "flights": 5,
+    "blockMinutes": 2582
   },
   "recent": [
+    {
+      "flightNumber": "CMA8528",
+      "dep": "PANC",
+      "arr": "KORD",
+      "pilot": "Athan C.",
+      "aircraft": "B77L",
+      "blockMin": 336,
+      "rating": 10,
+      "date": "2026-12-12T20:03:39.705Z"
+    },
     {
       "flightNumber": "CMA8915",
       "dep": "ZSPD",
@@ -67,11 +77,16 @@
   "topPilots": [
     {
       "name": "Athan C.",
-      "flights": 4,
-      "blockMinutes": 2246
+      "flights": 5,
+      "blockMinutes": 2582
     }
   ],
   "topRoutes": [
+    {
+      "dep": "PANC",
+      "arr": "KORD",
+      "flights": 1
+    },
     {
       "dep": "ZSPD",
       "arr": "PANC",
@@ -90,11 +105,6 @@
     {
       "dep": "VHHH",
       "arr": "LTAC",
-      "flights": 1
-    },
-    {
-      "dep": "LFPG",
-      "arr": "VHHH",
       "flights": 1
     }
   ]
